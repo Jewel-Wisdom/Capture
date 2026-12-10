@@ -1,0 +1,20 @@
+body
+{
+    color: white;
+    background: linear-gradient(rgb(173, 173, 238),rgb(131, 131, 242),rgb(96, 96, 255),rgb(63, 63, 255)blue,rgb(63, 63, 255)rgb(96, 96, 255)rgb(131, 131, 242)rgb(173, 173, 238));
+}
+.heading
+{
+    width: 80%;
+    font-size: 22px;
+}
+#camera
+{
+  border: 2px dashed aliceblue;
+  width: 350px;
+  height: 300px;
+}
+.name_of_objects, #result_object_name , #result_object_accuracy
+{
+    color: blueviolet;
+}
